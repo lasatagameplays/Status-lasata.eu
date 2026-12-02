@@ -487723,5 +487723,20 @@
       "status": "UP",
       "latency": 1242
     }
+  },
+  {
+    "timestamp": "2026-12-02T15:01:29Z",
+    "US": {
+      "status": "UP",
+      "latency": 590
+    },
+    "EU": {
+      "status": "UP",
+      "latency": 138
+    },
+    "ASIA": {
+      "status": "UP",
+      "latency": 351
+    }
   }
 ]
