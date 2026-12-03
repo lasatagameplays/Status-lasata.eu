@@ -493423,5 +493423,20 @@
       "status": "UP",
       "latency": 661
     }
+  },
+  {
+    "timestamp": "2026-12-03T23:21:13Z",
+    "US": {
+      "status": "UP",
+      "latency": 358
+    },
+    "EU": {
+      "status": "UP",
+      "latency": 123
+    },
+    "ASIA": {
+      "status": "UP",
+      "latency": 1071
+    }
   }
 ]
