@@ -492508,5 +492508,20 @@
       "status": "UP",
       "latency": 296
     }
+  },
+  {
+    "timestamp": "2026-12-03T18:15:50Z",
+    "US": {
+      "status": "UP",
+      "latency": 1369
+    },
+    "EU": {
+      "status": "UP",
+      "latency": 386
+    },
+    "ASIA": {
+      "status": "UP",
+      "latency": 636
+    }
   }
 ]
