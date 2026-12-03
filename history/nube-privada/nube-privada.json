@@ -491968,5 +491968,20 @@
       "status": "UP",
       "latency": 1169
     }
+  },
+  {
+    "timestamp": "2026-12-03T15:15:55Z",
+    "US": {
+      "status": "UP",
+      "latency": 360
+    },
+    "EU": {
+      "status": "UP",
+      "latency": 76
+    },
+    "ASIA": {
+      "status": "UP",
+      "latency": 3927
+    }
   }
 ]
