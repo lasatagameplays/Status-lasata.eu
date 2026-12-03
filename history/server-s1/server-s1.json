@@ -491983,5 +491983,20 @@
       "status": "UP",
       "latency": 900
     }
+  },
+  {
+    "timestamp": "2026-12-03T15:20:47Z",
+    "US": {
+      "status": "UP",
+      "latency": 478
+    },
+    "EU": {
+      "status": "UP",
+      "latency": 1189
+    },
+    "ASIA": {
+      "status": "UP",
+      "latency": 1557
+    }
   }
 ]
