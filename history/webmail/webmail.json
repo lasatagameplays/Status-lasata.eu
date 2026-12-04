@@ -494593,5 +494593,20 @@
       "status": "DOWN",
       "latency": 862
     }
+  },
+  {
+    "timestamp": "2026-12-04T05:55:40Z",
+    "US": {
+      "status": "DOWN",
+      "latency": 480
+    },
+    "EU": {
+      "status": "DOWN",
+      "latency": 138
+    },
+    "ASIA": {
+      "status": "DOWN",
+      "latency": 851
+    }
   }
 ]
