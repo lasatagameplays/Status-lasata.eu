@@ -504673,5 +504673,20 @@
       "status": "UP",
       "latency": 1617
     }
+  },
+  {
+    "timestamp": "2026-12-06T13:55:37Z",
+    "US": {
+      "status": "UP",
+      "latency": 389
+    },
+    "EU": {
+      "status": "UP",
+      "latency": 32
+    },
+    "ASIA": {
+      "status": "UP",
+      "latency": 632
+    }
   }
 ]
