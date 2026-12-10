@@ -521908,5 +521908,20 @@
       "status": "UP",
       "latency": 1555
     }
+  },
+  {
+    "timestamp": "2026-12-10T14:01:20Z",
+    "US": {
+      "status": "UP",
+      "latency": 362
+    },
+    "EU": {
+      "status": "UP",
+      "latency": 56
+    },
+    "ASIA": {
+      "status": "UP",
+      "latency": 1079
+    }
   }
 ]
