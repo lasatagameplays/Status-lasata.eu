@@ -521953,5 +521953,20 @@
       "status": "UP",
       "latency": 629
     }
+  },
+  {
+    "timestamp": "2026-12-10T14:15:51Z",
+    "US": {
+      "status": "UP",
+      "latency": 435
+    },
+    "EU": {
+      "status": "UP",
+      "latency": 237
+    },
+    "ASIA": {
+      "status": "UP",
+      "latency": 845
+    }
   }
 ]
