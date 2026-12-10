@@ -521053,5 +521053,20 @@
       "status": "UP",
       "latency": 540
     }
+  },
+  {
+    "timestamp": "2026-12-10T09:16:00Z",
+    "US": {
+      "status": "UP",
+      "latency": 511
+    },
+    "EU": {
+      "status": "UP",
+      "latency": 137
+    },
+    "ASIA": {
+      "status": "UP",
+      "latency": 884
+    }
   }
 ]
