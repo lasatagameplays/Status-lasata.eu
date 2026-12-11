@@ -525718,5 +525718,20 @@
       "status": "UP",
       "latency": 637
     }
+  },
+  {
+    "timestamp": "2026-12-11T11:11:00Z",
+    "US": {
+      "status": "UP",
+      "latency": 474
+    },
+    "EU": {
+      "status": "UP",
+      "latency": 64
+    },
+    "ASIA": {
+      "status": "UP",
+      "latency": 449
+    }
   }
 ]
