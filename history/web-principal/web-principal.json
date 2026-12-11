@@ -526378,5 +526378,20 @@
       "status": "UP",
       "latency": 13236
     }
+  },
+  {
+    "timestamp": "2026-12-11T14:50:51Z",
+    "US": {
+      "status": "UP",
+      "latency": 551
+    },
+    "EU": {
+      "status": "UP",
+      "latency": 101
+    },
+    "ASIA": {
+      "status": "UP",
+      "latency": 354
+    }
   }
 ]
