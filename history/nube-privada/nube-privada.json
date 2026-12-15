@@ -541963,5 +541963,20 @@
       "status": "UP",
       "latency": 804
     }
+  },
+  {
+    "timestamp": "2026-12-15T05:25:47Z",
+    "US": {
+      "status": "UP",
+      "latency": 130
+    },
+    "EU": {
+      "status": "UP",
+      "latency": 24
+    },
+    "ASIA": {
+      "status": "UP",
+      "latency": 2463
+    }
   }
 ]
