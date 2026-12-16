@@ -545788,5 +545788,20 @@
       "status": "MAINTENANCE",
       "latency": 0
     }
+  },
+  {
+    "timestamp": "2026-12-16T02:40:50Z",
+    "US": {
+      "status": "UP",
+      "latency": 869
+    },
+    "EU": {
+      "status": "UP",
+      "latency": 99
+    },
+    "ASIA": {
+      "status": "UP",
+      "latency": 572
+    }
   }
 ]
