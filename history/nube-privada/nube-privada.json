@@ -550078,5 +550078,20 @@
       "status": "UP",
       "latency": 547
     }
+  },
+  {
+    "timestamp": "2026-12-17T02:31:22Z",
+    "US": {
+      "status": "MAINTENANCE",
+      "latency": 0
+    },
+    "EU": {
+      "status": "MAINTENANCE",
+      "latency": 0
+    },
+    "ASIA": {
+      "status": "MAINTENANCE",
+      "latency": 0
+    }
   }
 ]
