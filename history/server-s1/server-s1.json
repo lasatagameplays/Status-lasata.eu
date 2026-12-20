@@ -565888,5 +565888,20 @@
       "status": "UP",
       "latency": 1155
     }
+  },
+  {
+    "timestamp": "2026-12-20T18:35:54Z",
+    "US": {
+      "status": "UP",
+      "latency": 361
+    },
+    "EU": {
+      "status": "DOWN",
+      "latency": 0
+    },
+    "ASIA": {
+      "status": "UP",
+      "latency": 757
+    }
   }
 ]
