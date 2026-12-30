@@ -607903,5 +607903,20 @@
       "status": "UP",
       "latency": 392
     }
+  },
+  {
+    "timestamp": "2026-12-30T12:01:26Z",
+    "US": {
+      "status": "UP",
+      "latency": 580
+    },
+    "EU": {
+      "status": "UP",
+      "latency": 196
+    },
+    "ASIA": {
+      "status": "UP",
+      "latency": 832
+    }
   }
 ]
