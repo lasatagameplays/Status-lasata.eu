@@ -614833,5 +614833,20 @@
       "status": "UP",
       "latency": 848
     }
+  },
+  {
+    "timestamp": "2027-01-01T02:31:07Z",
+    "US": {
+      "status": "MAINTENANCE",
+      "latency": 0
+    },
+    "EU": {
+      "status": "MAINTENANCE",
+      "latency": 0
+    },
+    "ASIA": {
+      "status": "MAINTENANCE",
+      "latency": 0
+    }
   }
 ]
