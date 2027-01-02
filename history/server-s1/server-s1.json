@@ -620128,5 +620128,20 @@
       "status": "UP",
       "latency": 741
     }
+  },
+  {
+    "timestamp": "2027-01-02T07:55:41Z",
+    "US": {
+      "status": "UP",
+      "latency": 485
+    },
+    "EU": {
+      "status": "UP",
+      "latency": 22
+    },
+    "ASIA": {
+      "status": "UP",
+      "latency": 850
+    }
   }
 ]
